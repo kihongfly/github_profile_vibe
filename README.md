@@ -40,8 +40,8 @@ python -m http.server 8080
 1. GitHub에서 새 저장소를 만듭니다.
 2. 이 폴더를 저장소에 push합니다.
 3. GitHub 저장소의 `Settings` → `Pages`로 이동합니다.
-4. `Build and deployment`에서 `Deploy from a branch`를 선택합니다.
-5. Branch는 `main`, folder는 `/root`를 선택합니다.
-6. 저장 후 안내되는 `https://username.github.io/repo-name/` 주소로 접속합니다.
+4. `Build and deployment`의 `Source`를 `GitHub Actions`로 선택합니다.
+5. `Actions` 탭에서 `Deploy to GitHub Pages` workflow를 실행하거나 `main` 브랜치에 push합니다.
+6. 배포가 끝나면 `https://username.github.io/repo-name/` 주소로 접속합니다.
 
 정적 상대 경로를 사용하므로 프로젝트 사이트 경로에서도 CSS, JavaScript, 이미지가 정상 로드됩니다.
