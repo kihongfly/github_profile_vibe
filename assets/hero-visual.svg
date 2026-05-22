@@ -1,0 +1,29 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Developer workspace dashboard</title>
+  <desc id="desc">A stylized code editor and product dashboard on a calm developer desk.</desc>
+  <rect width="960" height="720" fill="#EEE8DA"/>
+  <rect x="80" y="82" width="800" height="556" rx="18" fill="#17201D"/>
+  <rect x="112" y="124" width="736" height="472" rx="10" fill="#F9F7F1"/>
+  <rect x="112" y="124" width="736" height="54" rx="10" fill="#20342F"/>
+  <circle cx="146" cy="151" r="8" fill="#D96B4A"/>
+  <circle cx="174" cy="151" r="8" fill="#E0B85E"/>
+  <circle cx="202" cy="151" r="8" fill="#5CA995"/>
+  <rect x="142" y="214" width="278" height="28" rx="6" fill="#1F7A72"/>
+  <rect x="142" y="262" width="196" height="14" rx="7" fill="#B8CFC8"/>
+  <rect x="142" y="296" width="314" height="14" rx="7" fill="#D6D0C1"/>
+  <rect x="142" y="330" width="256" height="14" rx="7" fill="#D6D0C1"/>
+  <rect x="142" y="404" width="190" height="118" rx="10" fill="#D7EBE7"/>
+  <rect x="360" y="404" width="190" height="118" rx="10" fill="#F1E1D5"/>
+  <rect x="578" y="404" width="190" height="118" rx="10" fill="#E4E7C8"/>
+  <path d="M168 486L210 448L250 470L302 426" stroke="#1F7A72" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="390" y="438" width="130" height="16" rx="8" fill="#A7432D"/>
+  <rect x="390" y="472" width="92" height="16" rx="8" fill="#D6A287"/>
+  <rect x="612" y="438" width="40" height="58" rx="8" fill="#6C8C77"/>
+  <rect x="668" y="420" width="40" height="76" rx="8" fill="#1F7A72"/>
+  <rect x="724" y="456" width="40" height="40" rx="8" fill="#B8C26E"/>
+  <rect x="520" y="222" width="248" height="124" rx="12" fill="#17201D"/>
+  <rect x="548" y="250" width="88" height="12" rx="6" fill="#79C6B8"/>
+  <rect x="548" y="282" width="174" height="10" rx="5" fill="#F6F3EC"/>
+  <rect x="548" y="312" width="126" height="10" rx="5" fill="#B8CFC8"/>
+  <path d="M86 636H874" stroke="#D9D3C5" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg width="720" height="540" viewBox="0 0 720 540" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Automation project thumbnail</title>
+  <desc id="desc">A workflow automation interface with connected process nodes.</desc>
+  <rect width="720" height="540" fill="#F6F3EC"/>
+  <rect x="72" y="80" width="576" height="380" rx="18" fill="#FFFFFF" stroke="#D9D3C5" stroke-width="3"/>
+  <path d="M184 270H300M420 270H536M360 188V246M360 294V352" stroke="#1F7A72" stroke-width="10" stroke-linecap="round"/>
+  <rect x="112" y="226" width="144" height="88" rx="14" fill="#D7EBE7"/>
+  <rect x="288" y="136" width="144" height="88" rx="14" fill="#F1E1D5"/>
+  <rect x="288" y="316" width="144" height="88" rx="14" fill="#E4E7C8"/>
+  <rect x="464" y="226" width="144" height="88" rx="14" fill="#17201D"/>
+  <circle cx="184" cy="270" r="18" fill="#1F7A72"/>
+  <circle cx="360" cy="180" r="18" fill="#A7432D"/>
+  <circle cx="360" cy="360" r="18" fill="#6C8C77"/>
+  <circle cx="536" cy="270" r="18" fill="#79C6B8"/>
+  <rect x="136" y="252" width="72" height="12" rx="6" fill="#1F7A72"/>
+  <rect x="312" y="162" width="96" height="12" rx="6" fill="#A7432D"/>
+  <rect x="312" y="342" width="96" height="12" rx="6" fill="#6C8C77"/>
+  <rect x="488" y="252" width="96" height="12" rx="6" fill="#F6F3EC"/>
+</svg>

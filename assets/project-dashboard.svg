@@ -1,0 +1,16 @@
+<svg width="720" height="540" viewBox="0 0 720 540" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Dashboard project thumbnail</title>
+  <desc id="desc">A dashboard screen with charts and metric cards.</desc>
+  <rect width="720" height="540" fill="#F6F3EC"/>
+  <rect x="64" y="64" width="592" height="412" rx="18" fill="#FFFFFF" stroke="#D9D3C5" stroke-width="3"/>
+  <rect x="64" y="64" width="592" height="64" rx="18" fill="#20342F"/>
+  <rect x="104" y="166" width="148" height="86" rx="10" fill="#D7EBE7"/>
+  <rect x="286" y="166" width="148" height="86" rx="10" fill="#F1E1D5"/>
+  <rect x="468" y="166" width="148" height="86" rx="10" fill="#E4E7C8"/>
+  <rect x="104" y="292" width="330" height="132" rx="12" fill="#17201D"/>
+  <rect x="468" y="292" width="148" height="132" rx="12" fill="#EEE8DA"/>
+  <path d="M132 388L186 344L240 366L308 320L404 354" stroke="#79C6B8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="498" y="342" width="28" height="54" rx="7" fill="#1F7A72"/>
+  <rect x="542" y="318" width="28" height="78" rx="7" fill="#A7432D"/>
+  <rect x="586" y="360" width="28" height="36" rx="7" fill="#6C8C77"/>
+</svg>

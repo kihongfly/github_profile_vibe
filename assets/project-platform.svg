@@ -1,0 +1,18 @@
+<svg width="720" height="540" viewBox="0 0 720 540" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Collaboration platform project thumbnail</title>
+  <desc id="desc">A kanban style collaboration platform interface.</desc>
+  <rect width="720" height="540" fill="#EEE8DA"/>
+  <rect x="70" y="70" width="580" height="400" rx="18" fill="#17201D"/>
+  <rect x="104" y="110" width="180" height="320" rx="12" fill="#F9F7F1"/>
+  <rect x="314" y="110" width="180" height="320" rx="12" fill="#F9F7F1"/>
+  <rect x="524" y="110" width="92" height="320" rx="12" fill="#F9F7F1"/>
+  <rect x="128" y="146" width="104" height="16" rx="8" fill="#1F7A72"/>
+  <rect x="338" y="146" width="104" height="16" rx="8" fill="#A7432D"/>
+  <rect x="548" y="146" width="44" height="16" rx="8" fill="#6C8C77"/>
+  <rect x="128" y="198" width="132" height="62" rx="8" fill="#D7EBE7"/>
+  <rect x="128" y="282" width="132" height="62" rx="8" fill="#F1E1D5"/>
+  <rect x="338" y="198" width="132" height="62" rx="8" fill="#E4E7C8"/>
+  <rect x="338" y="282" width="132" height="62" rx="8" fill="#D7EBE7"/>
+  <rect x="338" y="366" width="132" height="34" rx="8" fill="#F1E1D5"/>
+  <rect x="548" y="198" width="44" height="202" rx="8" fill="#D7EBE7"/>
+</svg>
